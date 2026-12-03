@@ -16,9 +16,9 @@ sync, so it always reflects the current monthly line-up.
 
 | Cover | Game | Platforms | Genre |
 | --- | --- | --- | --- |
-| <a href="https://store.playstation.com/en-us/concept/201061"><img src="https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/V6WJkRhfNIQ3ePfAmrLSfGng.png" width="120" alt="Dead Island 2"></a> | [Dead Island 2](https://store.playstation.com/en-us/concept/201061) | PS5, PS4 | Action |
-| <a href="https://store.playstation.com/en-us/concept/10012399"><img src="https://image.api.playstation.com/vulcan/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png" width="120" alt="Monster Train 2"></a> | [Monster Train 2](https://store.playstation.com/en-us/concept/10012399) | PS5 | Strategy |
-| <a href="https://store.playstation.com/en-us/concept/10009064"><img src="https://image.api.playstation.com/vulcan/ap/rnd/202409/1221/c785b0366d8f84a18dd17a0d046fdee92ccd6195d79c81a1.png" width="120" alt="Tomb Raider IV-VI Remastered PS4 &amp; PS5"></a> | [Tomb Raider IV-VI Remastered PS4 & PS5](https://store.playstation.com/en-us/concept/10009064) | PS4, PS5 | Action |
+| <a href="https://store.playstation.com/en-us/concept/10007451"><img src="https://image.api.playstation.com/vulcan/ap/rnd/202305/1613/9777cf3a37b8f0c06587f69d4385944e9169ec1d433e4c27.png" width="120" alt="Amnesia: The Bunker"></a> | [Amnesia: The Bunker](https://store.playstation.com/en-us/concept/10007451) | PS4 | Horror, Action |
+| <a href="https://store.playstation.com/en-us/concept/217012"><img src="https://image.api.playstation.com/vulcan/ap/rnd/202312/2208/e4b4b4b9bba306e560f5ea1a6ea985692cce579f8b826c0b.png" width="120" alt="DRAGON BALL XENOVERSE 2 PS4 &amp; PS5"></a> | [DRAGON BALL XENOVERSE 2 PS4 & PS5](https://store.playstation.com/en-us/concept/217012) | PS4, PS5 | Fighting, Casual, Action |
+| <a href="https://store.playstation.com/en-us/concept/10009018"><img src="https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/90881f77d349bee47f6629b340a2b722925975e587c26bd4.png" width="120" alt="Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"></a> | [Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition](https://store.playstation.com/en-us/concept/10009018) | PS4, PS5 | Sports |
 
 <!-- END MONTHLY GAMES -->
 
