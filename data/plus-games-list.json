@@ -3542,8 +3542,8 @@
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1119/4b2bc50a0bb1fa4a27273cd583b59e922de33a3d9da23a59.png",
         "name": "Crow Country",
         "nameEn": "Crow Country",
-        "productId": "UP6093-PPSA19067_00-0438761103283229",
-        "releaseDate": "2024-05-09T15:00:00Z",
+        "productId": "UP6093-CUSA45567_00-0160994265024834",
+        "releaseDate": "2024-10-22T15:00:00Z",
         "streamingSupported": true
       },
       {
@@ -7518,7 +7518,7 @@
         "genre": [
           "ACTION"
         ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0517/6d1f643eec5087e543287e54a123277ec3bcda956d5d5158.png",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0721/0048990f2ccb2e6f6ee1dd45212e12dd4556422214243247.png",
         "name": "HELLDIVERS™ 2",
         "nameEn": "HELLDIVERS™ 2",
         "productId": "UP9000-PPSA01413_00-HELLDIVERS200000",
@@ -12919,7 +12919,7 @@
         "genre": [
           "ADVENTURE"
         ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1117/252b7056c5ed89c910b3182d8ca3bc60e21ffa136fb8d96f.png",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2619/1510ac6af21227366b3818f4cc426ba153d37ab0f7501993.png",
         "name": "RuneScape: Dragonwilds",
         "nameEn": "RuneScape: Dragonwilds",
         "productId": "EP5300-PPSA34114_00-0779566544583078",
