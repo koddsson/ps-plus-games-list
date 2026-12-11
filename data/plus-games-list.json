@@ -14577,7 +14577,7 @@
   },
   {
     "catalogKey": "T",
-    "count": 63,
+    "count": 64,
     "games": [
       {
         "ageRating": {
@@ -14832,6 +14832,48 @@
         "productId": "UP0751-CUSA13594_00-TETRISEFFECT0000",
         "releaseDate": "2018-11-09T05:00:00Z",
         "streamingSupported": false
+      },
+      {
+        "ageRating": {
+          "authority": "ESRB",
+          "description": "ESRB Mature",
+          "descriptors": [
+            {
+              "description": "Blood and Gore",
+              "name": "ESRB_BLOOD_AND_GORE"
+            },
+            {
+              "description": "Strong Language",
+              "name": "ESRB_STRONG_LANGUAGE"
+            },
+            {
+              "description": "Use of Drugs and Alcohol",
+              "name": "ESRB_USE_OF_DRUGS_AND_ALCOHOL"
+            },
+            {
+              "description": "Violence",
+              "name": "ESRB_VIOLENCE"
+            }
+          ],
+          "interactiveElements": [],
+          "name": "ESRB_MATURE",
+          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/m.png",
+          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/m.png"
+        },
+        "conceptId": 10008217,
+        "conceptUrl": "https://store.playstation.com/en-us/concept/10008217",
+        "device": [
+          "PS5"
+        ],
+        "genre": [
+          "ADVENTURE"
+        ],
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2515/ed6ddbde049f0d584a91e8a55720f780c1fee09fd73ad210.png",
+        "name": "The Alters",
+        "nameEn": "The Alters",
+        "productId": "EP4361-PPSA16033_00-0158231446437401",
+        "releaseDate": "2025-06-13T12:00:00Z",
+        "streamingSupported": true
       },
       {
         "ageRating": {
