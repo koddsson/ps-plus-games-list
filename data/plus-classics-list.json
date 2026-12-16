@@ -3918,7 +3918,7 @@
   },
   {
     "catalogKey": "R",
-    "count": 15,
+    "count": 16,
     "games": [
       {
         "ageRating": {
@@ -4077,6 +4077,37 @@
         "nameEn": "Ratchet & Clank: Size Matters",
         "productId": "UP9000-PPSA14431_00-UCUS986330000000",
         "releaseDate": "2024-07-16T16:00:00Z",
+        "streamingSupported": true
+      },
+      {
+        "ageRating": {
+          "authority": "ESRB",
+          "description": "ESRB Everyone 10+",
+          "descriptors": [
+            {
+              "description": "Fantasy Violence",
+              "name": "ESRB_FANTASY_VIOLENCE"
+            }
+          ],
+          "interactiveElements": [],
+          "name": "ESRB_EVERYONE_10",
+          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/e10.png",
+          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/e10.png"
+        },
+        "conceptId": 10015971,
+        "conceptUrl": "https://store.playstation.com/en-us/concept/10015971",
+        "device": [
+          "PS4",
+          "PS5"
+        ],
+        "genre": [
+          "ADVENTURE"
+        ],
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/787b0004133f1f15e8dff54dad840b659d8608b695670bb6.png",
+        "name": "Ratchet & Clank™",
+        "nameEn": "Ratchet & Clank™",
+        "productId": "UP9000-PPSA31556_00-SCUS971990000000",
+        "releaseDate": "2026-12-15T17:00:00Z",
         "streamingSupported": true
       },
       {
@@ -5301,7 +5332,7 @@
   },
   {
     "catalogKey": "T",
-    "count": 22,
+    "count": 23,
     "games": [
       {
         "ageRating": {
@@ -5465,6 +5496,42 @@
         "nameEn": "TEKKEN2 PS4 & PS5",
         "productId": "UP0700-PPSA07703_00-TEKKEN2000000000",
         "releaseDate": "2022-06-13T12:00:00Z",
+        "streamingSupported": true
+      },
+      {
+        "ageRating": {
+          "authority": "ESRB",
+          "description": "ESRB Everyone 10+",
+          "descriptors": [
+            {
+              "description": "Alcohol Reference",
+              "name": "ESRB_ALCOHOL_REFERENCE"
+            },
+            {
+              "description": "Language",
+              "name": "ESRB_LANGUAGE"
+            }
+          ],
+          "interactiveElements": [],
+          "name": "ESRB_EVERYONE_10",
+          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/e10.png",
+          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/e10.png"
+        },
+        "conceptId": 10012314,
+        "conceptUrl": "https://store.playstation.com/en-us/concept/10012314",
+        "device": [
+          "PS4",
+          "PS5"
+        ],
+        "genre": [
+          "PUZZLE",
+          "ARCADE"
+        ],
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1415/4afa6dcb1141e3ba19e4c048e1fe7024cbf17618cec83f0e.png",
+        "name": "Tetris® Forever",
+        "nameEn": "Tetris® Forever",
+        "productId": "UP7818-PPSA25646_00-0489727546626150",
+        "releaseDate": "2024-11-12T17:00:00Z",
         "streamingSupported": true
       },
       {
