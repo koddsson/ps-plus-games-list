@@ -1,7 +1,7 @@
 [
   {
     "catalogKey": "A",
-    "count": 38,
+    "count": 39,
     "games": [
       {
         "ageRating": {
@@ -1396,6 +1396,40 @@
         "nameEn": "Assetto Corsa Competizione",
         "productId": "UP4040-PPSA03847_00-ACCOMPPS50000000",
         "releaseDate": "2022-02-22T17:00:00Z",
+        "streamingSupported": true
+      },
+      {
+        "ageRating": {
+          "authority": "ESRB",
+          "description": "ESRB Everyone 10+",
+          "descriptors": [
+            {
+              "description": "Crude Humor",
+              "name": "ESRB_CRUDE_HUMOR"
+            },
+            {
+              "description": "Fantasy Violence",
+              "name": "ESRB_FANTASY_VIOLENCE"
+            }
+          ],
+          "interactiveElements": [],
+          "name": "ESRB_EVERYONE_10",
+          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/e10.png",
+          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/e10.png"
+        },
+        "conceptId": 10002684,
+        "conceptUrl": "https://store.playstation.com/en-us/concept/10002684",
+        "device": [
+          "PS5"
+        ],
+        "genre": [
+          "ACTION"
+        ],
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
+        "name": "ASTRO BOT",
+        "nameEn": "ASTRO BOT",
+        "productId": "UP9000-PPSA21564_00-0000000000000000",
+        "releaseDate": "2024-09-06T04:00:00Z",
         "streamingSupported": true
       },
       {
@@ -3542,8 +3576,8 @@
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1119/4b2bc50a0bb1fa4a27273cd583b59e922de33a3d9da23a59.png",
         "name": "Crow Country",
         "nameEn": "Crow Country",
-        "productId": "UP6093-PPSA19067_00-0438761103283229",
-        "releaseDate": "2024-05-09T15:00:00Z",
+        "productId": "UP6093-CUSA45567_00-0160994265024834",
+        "releaseDate": "2024-10-22T15:00:00Z",
         "streamingSupported": true
       },
       {
@@ -3646,52 +3680,6 @@
     "catalogKey": "D",
     "count": 32,
     "games": [
-      {
-        "ageRating": {
-          "authority": "ESRB",
-          "description": "ESRB Teen",
-          "descriptors": [
-            {
-              "description": "Blood",
-              "name": "ESRB_BLOOD"
-            },
-            {
-              "description": "Drug Reference",
-              "name": "ESRB_DRUG_REFERENCE"
-            },
-            {
-              "description": "Fantasy Violence",
-              "name": "ESRB_FANTASY_VIOLENCE"
-            },
-            {
-              "description": "Language",
-              "name": "ESRB_LANGUAGE"
-            },
-            {
-              "description": "Partial Nudity",
-              "name": "ESRB_PARTIAL_NUDITY"
-            }
-          ],
-          "interactiveElements": [],
-          "name": "ESRB_TEEN",
-          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/t.png",
-          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/t.png"
-        },
-        "conceptId": 227128,
-        "conceptUrl": "https://store.playstation.com/en-us/concept/227128",
-        "device": [
-          "PS4"
-        ],
-        "genre": [
-          "ROLE_PLAYING_GAMES"
-        ],
-        "imageUrl": "https://image.api.playstation.com/cdn/UP0031/CUSA06963_00/IHmapNtxOXRopjQLF2LFwrVG6derMnQd.png",
-        "name": "Dark Rose Valkyrie",
-        "nameEn": "Dark Rose Valkyrie",
-        "productId": "UP0031-CUSA06963_00-GAMEDARKROSEUSA0",
-        "releaseDate": "2017-06-06T00:00:00Z",
-        "streamingSupported": false
-      },
       {
         "ageRating": {
           "authority": "ESRB",
@@ -5051,6 +5039,49 @@
         "productId": "UP4108-CUSA10448_00-EPICGAMENA000000",
         "releaseDate": "2018-03-13T04:00:00Z",
         "streamingSupported": false
+      },
+      {
+        "ageRating": {
+          "authority": "ESRB",
+          "description": "ESRB Teen",
+          "descriptors": [
+            {
+              "description": "Mild Language",
+              "name": "ESRB_MILD_LANGUAGE"
+            },
+            {
+              "description": "Use of Alcohol",
+              "name": "ESRB_USE_OF_ALCOHOL"
+            },
+            {
+              "description": "Violence",
+              "name": "ESRB_VIOLENCE"
+            }
+          ],
+          "interactiveElements": [
+            {
+              "description": "In-Game Purchases",
+              "name": "ESRB_IN_GAME_PURCHASES"
+            }
+          ],
+          "name": "ESRB_TEEN",
+          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/t.png",
+          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/t.png"
+        },
+        "conceptId": 10008191,
+        "conceptUrl": "https://store.playstation.com/en-us/concept/10008191",
+        "device": [
+          "PS5"
+        ],
+        "genre": [
+          "ACTION"
+        ],
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202410/3101/2ba9c1b910e2d5544ffa9d2dc648bf5c16008e4244e4b5f2.png",
+        "name": "DYNASTY WARRIORS: ORIGINS",
+        "nameEn": "DYNASTY WARRIORS: ORIGINS",
+        "productId": "JP0106-PPSA15972_00-DWORIGINSGAME000",
+        "releaseDate": "2025-01-17T05:00:00Z",
+        "streamingSupported": true
       }
     ]
   },
@@ -5675,48 +5706,8 @@
   },
   {
     "catalogKey": "F",
-    "count": 27,
+    "count": 26,
     "games": [
-      {
-        "ageRating": {
-          "authority": "ESRB",
-          "description": "ESRB Mature",
-          "descriptors": [
-            {
-              "description": "Blood",
-              "name": "ESRB_BLOOD"
-            },
-            {
-              "description": "Strong Language",
-              "name": "ESRB_STRONG_LANGUAGE"
-            },
-            {
-              "description": "Violence",
-              "name": "ESRB_VIOLENCE"
-            }
-          ],
-          "interactiveElements": [],
-          "name": "ESRB_MATURE",
-          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/m.png",
-          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/m.png"
-        },
-        "conceptId": 231804,
-        "conceptUrl": "https://store.playstation.com/en-us/concept/231804",
-        "device": [
-          "PS4"
-        ],
-        "genre": [
-          "ADVENTURE",
-          "ACTION",
-          "ROLE_PLAYING_GAMES"
-        ],
-        "imageUrl": "https://image.api.playstation.com/cdn/UP4389/CUSA11498_00/FptXkeVvFtvjIKvdC1HbsYXq7v8T5X27.png",
-        "name": "Fade to Silence",
-        "nameEn": "Fade to Silence",
-        "productId": "UP4389-CUSA11498_00-FADETOSILENCEUS1",
-        "releaseDate": "2019-04-30T04:00:00Z",
-        "streamingSupported": false
-      },
       {
         "ageRating": {
           "authority": "ESRB",
@@ -6842,7 +6833,7 @@
   },
   {
     "catalogKey": "G",
-    "count": 13,
+    "count": 12,
     "games": [
       {
         "ageRating": {
@@ -7093,55 +7084,6 @@
         "nameEn": "Granblue Fantasy Versus: Rising Standard Edition",
         "productId": "UP5460-PPSA16602_00-GBVSRSTD00000001",
         "releaseDate": "2023-12-14T05:00:00Z",
-        "streamingSupported": true
-      },
-      {
-        "ageRating": {
-          "authority": "ESRB",
-          "description": "ESRB Teen",
-          "descriptors": [
-            {
-              "description": "Language",
-              "name": "ESRB_LANGUAGE"
-            },
-            {
-              "description": "Mild Suggestive Themes",
-              "name": "ESRB_MILD_SUGGESTIVETHEMES"
-            },
-            {
-              "description": "Violence",
-              "name": "ESRB_VIOLENCE"
-            }
-          ],
-          "interactiveElements": [
-            {
-              "description": "In-Game Purchases",
-              "name": "ESRB_IN_GAME_PURCHASES"
-            },
-            {
-              "description": "Users Interact",
-              "name": "ESRB_USERS_INTERACT"
-            }
-          ],
-          "name": "ESRB_TEEN",
-          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/t.png",
-          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/t.png"
-        },
-        "conceptId": 229066,
-        "conceptUrl": "https://store.playstation.com/en-us/concept/229066",
-        "device": [
-          "PS4",
-          "PS5"
-        ],
-        "genre": [
-          "ROLE_PLAYING_GAMES",
-          "ACTION"
-        ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0711/bd65ba90dac453a151a9a6fc0fd4b0744c414d38cdccb900.png",
-        "name": "Granblue Fantasy: Relink Standard Edition",
-        "nameEn": "Granblue Fantasy: Relink Standard Edition",
-        "productId": "UP5460-PPSA06954_00-GBRELINKDGTLSTD1",
-        "releaseDate": "2024-01-29T05:00:00Z",
         "streamingSupported": true
       },
       {
@@ -7983,7 +7925,7 @@
           "ACTION",
           "PUZZLE"
         ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2414/cee9b1f4c4e68b0a6a0579eec34888a69a1082194b109a42.png",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/2e6cd70c22fac68b8ac602ea7f44b4bf1d5f79007d7a1ae2.png",
         "name": "Human: Fall Flat PS4 & PS5",
         "nameEn": "Human: Fall Flat PS4 & PS5",
         "productId": "UP4395-PPSA02431_00-HFFGAME000000PS5",
@@ -9264,7 +9206,7 @@
   },
   {
     "catalogKey": "M",
-    "count": 31,
+    "count": 32,
     "games": [
       {
         "ageRating": {
@@ -9723,6 +9665,60 @@
         "productId": "UP9000-PPSA03016_00-MARVELSPIDERMAN2",
         "releaseDate": "2023-10-20T04:00:00Z",
         "streamingSupported": true
+      },
+      {
+        "ageRating": {
+          "authority": "ESRB",
+          "description": "ESRB Mature 17+",
+          "descriptors": [
+            {
+              "description": "Blood",
+              "name": "ESRB_BLOOD"
+            },
+            {
+              "description": "Drug Reference",
+              "name": "ESRB_DRUG_REFERENCE"
+            },
+            {
+              "description": "Partial Nudity",
+              "name": "ESRB_PARTIAL_NUDITY"
+            },
+            {
+              "description": "Sexual Content",
+              "name": "ESRB_SEXUAL_CONTENT"
+            },
+            {
+              "description": "Strong Language",
+              "name": "ESRB_STRONG_LANGUAGE"
+            },
+            {
+              "description": "Use of Alcohol",
+              "name": "ESRB_USE_OF_ALCOHOL"
+            },
+            {
+              "description": "Violence",
+              "name": "ESRB_VIOLENCE"
+            }
+          ],
+          "interactiveElements": [],
+          "name": "ESRB_MATURE_17",
+          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/m17.png",
+          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/m17.png"
+        },
+        "conceptId": 10000606,
+        "conceptUrl": "https://store.playstation.com/en-us/concept/10000606",
+        "device": [
+          "PS4"
+        ],
+        "genre": [
+          "UNIQUE"
+        ],
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2517/xK2b8gY5A5oyYlc1pnUUVEm5.png",
+        "name": "Mass Effect™ Legendary Edition",
+        "nameEn": "Mass Effect™ Legendary Edition",
+        "productId": "UP0006-CUSA19500_00-METR000000000000",
+        "releaseDate": "2021-05-14T04:00:00Z",
+        "streamingSupported": false
       },
       {
         "ageRating": {
@@ -12930,7 +12926,7 @@
   },
   {
     "catalogKey": "S",
-    "count": 41,
+    "count": 40,
     "games": [
       {
         "ageRating": {
@@ -13725,38 +13721,6 @@
         "nameEn": "Snow Bros. Wonderland",
         "productId": "UP6026-PPSA25703_00-SNOWBROSWL000000",
         "releaseDate": "2024-11-28T12:00:00Z",
-        "streamingSupported": true
-      },
-      {
-        "ageRating": {
-          "authority": "ESRB",
-          "description": "ESRB Everyone 10+",
-          "descriptors": [
-            {
-              "description": "Mild Violence",
-              "name": "ESRB_MILD_VIOLENCE"
-            }
-          ],
-          "interactiveElements": [],
-          "name": "ESRB_EVERYONE_10",
-          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/e10.png",
-          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/e10.png"
-        },
-        "conceptId": 10007617,
-        "conceptUrl": "https://store.playstation.com/en-us/concept/10007617",
-        "device": [
-          "PS4",
-          "PS5"
-        ],
-        "genre": [
-          "ADVENTURE",
-          "PUZZLE"
-        ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2810/a7fef55185b08f916c06d1f4de7ccfe1f4177bf8c88f6336.png",
-        "name": "Somerville",
-        "nameEn": "Somerville",
-        "productId": "UP6659-PPSA16663_00-0205179158808650",
-        "releaseDate": "2023-08-31T13:00:00Z",
         "streamingSupported": true
       },
       {
