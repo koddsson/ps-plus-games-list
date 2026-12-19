@@ -3334,9 +3334,9 @@
         "genre": [
           "HORROR"
         ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2010/e0a5d7a111689a405c31627d2a88e098bff5be7d1b2547f7.png",
-        "name": "CONSCRIPT",
-        "nameEn": "CONSCRIPT",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1115/f77cdbf665dc40d555836e8e7c657cee367ca3230c5cd715.png",
+        "name": "CONSCRIPT: Director's Cut",
+        "nameEn": "CONSCRIPT: Director's Cut",
         "productId": "UP4064-PPSA21130_00-CONSCRIPT0000000",
         "releaseDate": "2024-07-23T04:00:00Z",
         "streamingSupported": true
@@ -3576,8 +3576,8 @@
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1119/4b2bc50a0bb1fa4a27273cd583b59e922de33a3d9da23a59.png",
         "name": "Crow Country",
         "nameEn": "Crow Country",
-        "productId": "UP6093-PPSA19067_00-0438761103283229",
-        "releaseDate": "2024-05-09T15:00:00Z",
+        "productId": "UP6093-CUSA45567_00-0160994265024834",
+        "releaseDate": "2024-10-22T15:00:00Z",
         "streamingSupported": true
       },
       {
