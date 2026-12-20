@@ -11185,7 +11185,7 @@
   },
   {
     "catalogKey": "P",
-    "count": 24,
+    "count": 23,
     "games": [
       {
         "ageRating": {
@@ -11888,41 +11888,6 @@
         "productId": "UP8103-PPSA21631_00-0349038686339467",
         "releaseDate": "2024-09-20T14:00:00Z",
         "streamingSupported": true
-      },
-      {
-        "ageRating": {
-          "authority": "ESRB",
-          "description": "ESRB Teen",
-          "descriptors": [],
-          "interactiveElements": [
-            {
-              "description": "In-Game Purchases",
-              "name": "ESRB_IN_GAME_PURCHASES"
-            },
-            {
-              "description": "Users Interact",
-              "name": "ESRB_USERS_INTERACT"
-            }
-          ],
-          "name": "ESRB_TEEN",
-          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/t.png",
-          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/t.png"
-        },
-        "conceptId": 233468,
-        "conceptUrl": "https://store.playstation.com/en-us/concept/233468",
-        "device": [
-          "PS4"
-        ],
-        "genre": [
-          "FIGHTING",
-          "FIGHTING"
-        ],
-        "imageUrl": "https://image.api.playstation.com/cdn/UP4827/CUSA15145_00/8SF61SoBSGvTqxFB9uqgjdvBKnlipoPE.png",
-        "name": "Power Rangers: Battle For The Grid",
-        "nameEn": "Power Rangers: Battle For The Grid",
-        "productId": "UP4827-CUSA15145_00-BATTLEFORTHEGRID",
-        "releaseDate": "2019-04-02T04:00:00Z",
-        "streamingSupported": false
       },
       {
         "ageRating": {
