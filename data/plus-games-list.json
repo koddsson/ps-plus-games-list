@@ -3576,8 +3576,8 @@
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1119/4b2bc50a0bb1fa4a27273cd583b59e922de33a3d9da23a59.png",
         "name": "Crow Country",
         "nameEn": "Crow Country",
-        "productId": "UP6093-CUSA45567_00-0160994265024834",
-        "releaseDate": "2024-10-22T15:00:00Z",
+        "productId": "UP6093-PPSA19067_00-0438761103283229",
+        "releaseDate": "2024-05-09T15:00:00Z",
         "streamingSupported": true
       },
       {
@@ -8661,7 +8661,7 @@
   },
   {
     "catalogKey": "L",
-    "count": 15,
+    "count": 16,
     "games": [
       {
         "ageRating": {
@@ -8922,6 +8922,41 @@
         "productId": "UP1018-CUSA07739_00-LEGONINJAGOMOVIE",
         "releaseDate": "2017-09-22T04:00:00Z",
         "streamingSupported": false
+      },
+      {
+        "ageRating": {
+          "authority": "ESRB",
+          "description": "ESRB Everyone",
+          "descriptors": [
+            {
+              "description": "Comic Mischief",
+              "name": "ESRB_COMIC_MISCHIEF"
+            },
+            {
+              "description": "Mild Fantasy Violence",
+              "name": "ESRB_MILD_FANTASY_VIOLENCE"
+            }
+          ],
+          "interactiveElements": [],
+          "name": "ESRB_EVERYONE",
+          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/e.png",
+          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/e.png"
+        },
+        "conceptId": 10014603,
+        "conceptUrl": "https://store.playstation.com/en-us/concept/10014603",
+        "device": [
+          "PS4",
+          "PS5"
+        ],
+        "genre": [
+          "PARTY"
+        ],
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0821/ade7404425c20a8c9dfddb1f6fec66f3fa1596046a450efa.png",
+        "name": "LEGO® Party!",
+        "nameEn": "LEGO® Party!",
+        "productId": "UB1599-PPSA29140_00-LEGOPARTYSIEA000",
+        "releaseDate": "2025-09-30T16:00:00Z",
+        "streamingSupported": true
       },
       {
         "ageRating": {
@@ -9206,7 +9241,7 @@
   },
   {
     "catalogKey": "M",
-    "count": 32,
+    "count": 33,
     "games": [
       {
         "ageRating": {
@@ -9425,6 +9460,50 @@
         "nameEn": "Maneater PS4 & PS5",
         "productId": "UP0115-PPSA01861_00-MANEATER00000001",
         "releaseDate": "2020-11-12T05:00:00Z",
+        "streamingSupported": true
+      },
+      {
+        "ageRating": {
+          "authority": "ESRB",
+          "description": "ESRB Everyone 10+",
+          "descriptors": [
+            {
+              "description": "Animated Blood",
+              "name": "ESRB_ANIMATED_BLOOD"
+            },
+            {
+              "description": "Fantasy Violence",
+              "name": "ESRB_FANTASY_VIOLENCE"
+            },
+            {
+              "description": "Mild Language",
+              "name": "ESRB_MILD_LANGUAGE"
+            }
+          ],
+          "interactiveElements": [
+            {
+              "description": "In-Game Purchases",
+              "name": "ESRB_IN_GAME_PURCHASES"
+            }
+          ],
+          "name": "ESRB_EVERYONE_10",
+          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/e10.png",
+          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/e10.png"
+        },
+        "conceptId": 10012545,
+        "conceptUrl": "https://store.playstation.com/en-us/concept/10012545",
+        "device": [
+          "PS4",
+          "PS5"
+        ],
+        "genre": [
+          "ACTION"
+        ],
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2212/542f13adf581e38321a86470764dbc0ac1b157ed80e1f8b5.png",
+        "name": "MARVEL Cosmic Invasion",
+        "nameEn": "MARVEL Cosmic Invasion",
+        "productId": "EP1470-PPSA29629_00-MARVELADOTEMUPS5",
+        "releaseDate": "2025-12-01T16:00:00Z",
         "streamingSupported": true
       },
       {
@@ -14506,7 +14585,7 @@
   },
   {
     "catalogKey": "T",
-    "count": 64,
+    "count": 65,
     "games": [
       {
         "ageRating": {
@@ -14609,6 +14688,41 @@
         "nameEn": "Tales of ARISE - Beyond the Dawn Edition PS4 & PS5",
         "productId": "UP0700-PPSA02794_00-BTDEDITION000000",
         "releaseDate": "2023-09-19T22:00:00Z",
+        "streamingSupported": true
+      },
+      {
+        "ageRating": {
+          "authority": "ESRB",
+          "description": "ESRB Everyone",
+          "descriptors": [
+            {
+              "description": "Alcohol Reference",
+              "name": "ESRB_ALCOHOL_REFERENCE"
+            },
+            {
+              "description": "Use of Tobacco",
+              "name": "ESRB_USE_OF_TOBACCO"
+            }
+          ],
+          "interactiveElements": [],
+          "name": "ESRB_EVERYONE",
+          "url": "https://image.api.playstation.com/grc/images/ratings/hd/esrb/e.png",
+          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/esrb/e.png"
+        },
+        "conceptId": 10010195,
+        "conceptUrl": "https://store.playstation.com/en-us/concept/10010195",
+        "device": [
+          "PS5"
+        ],
+        "genre": [
+          "SIMULATION",
+          "ROLE_PLAYING_GAMES"
+        ],
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1510/a9ac2d9a816ad6af0df3b0fc8d3c9196e8343a7d1514c40e.png",
+        "name": "Tales of the Shire: A The Lord of The Rings™ Game",
+        "nameEn": "Tales of the Shire: A The Lord of The Rings™ Game",
+        "productId": "UP4581-PPSA21218_00-TOTSGAME0000SIEA",
+        "releaseDate": "2025-07-29T16:00:00Z",
         "streamingSupported": true
       },
       {
